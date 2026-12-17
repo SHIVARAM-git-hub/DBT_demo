@@ -1,0 +1,7 @@
+
+sources:
+  - name: Snowflake
+    database: demo  
+    schema: demo_schema  
+    tables:
+      - name: employees
